@@ -1,2 +1,24 @@
 .DS_Store
 SSH/
+#
+ raw microscopy data
+*.czi
+*.nd2
+*.ims
+*.lif
+*.tif
+*.tiff
+
+# intermediate results
+data/raw/
+data/intermediate/
+data/stitched/
+outputs/
+
+# python
+__pycache__/
+.ipynb_checkpoints/
+
+# mac
+.DS_Store
+
